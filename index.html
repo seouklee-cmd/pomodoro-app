@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>집중력 뽀모도로 타이머 & 할 일 메모</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- 타이머 카드 -->
+    <section class="card timer-wrapper">
+      <h1>집중력 뽀모도로 타이머</h1>
+      <p class="subtitle">25분 집중하고 5분 휴식하며 오늘의 핵심 업무를 끝내보세요.</p>
+
+      <!-- 오늘 집중 세션 통계 바 -->
+      <div class="stats-bar">
+        <span class="stats-text">오늘 완료한 집중 세션: <strong id="sessionCount">0</strong>회</span>
+        <button id="resetStatsBtn" class="btn-stats-reset">기록 초기화</button>
+      </div>
+
+      <div id="modeBadge" class="mode-badge">집중 모드 (25분)</div>
+      <div id="timerDisplay" class="timer-display">25:00</div>
+      <div class="btn-group">
+        <button id="startPauseBtn" class="btn-primary">25분 집중 시작</button>
+        <button id="breakBtn" class="btn-secondary">5분 휴식</button>
+        <button id="resetBtn" class="btn-secondary">초기화</button>
+      </div>
+    </section>
+
+    <!-- 할 일 메모 카드 -->
+    <section class="card">
+      <div class="todo-header">
+        <h2>오늘의 할 일</h2>
+        <span id="todoCount" class="todo-count">0 / 0 완료</span>
+      </div>
+      <div class="todo-input-row">
+        <input type="text" id="todoInput" placeholder="예: 기획안 초안 1페이지 작성하기" />
+        <button id="addBtn" class="btn-primary">추가</button>
+      </div>
+      <ul id="todoList" class="todo-list"></ul>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

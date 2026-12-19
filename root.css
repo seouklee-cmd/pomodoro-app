@@ -1,0 +1,245 @@
+:root {
+  --bg: #F5F5F7;
+  --card: #FFFFFF;
+  --navy: #1E3A5F;
+  --navy-hover: #152A45;
+  --text: #222222;
+  --muted: #6E7681;
+  --border: #E5E7EB;
+  --danger: #C2410C;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Pretendard", "Malgun Gothic", -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  padding: 32px 16px;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--card);
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border);
+}
+
+h1 {
+  font-size: 1.25rem;
+  text-align: center;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: var(--muted);
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* 오늘 집중 세션 통계 바 */
+.stats-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #F4F7FB;
+  border: 1px solid #DCE5F0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.stats-text strong {
+  color: var(--navy);
+  font-size: 1rem;
+}
+
+.btn-stats-reset {
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.8rem;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-stats-reset:hover {
+  background-color: #E5EAF0;
+  color: var(--text);
+}
+
+/* 타이머 영역 */
+.mode-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background-color: #EBF1F8;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.timer-wrapper {
+  text-align: center;
+}
+
+.timer-display {
+  font-size: 4rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--navy);
+  margin: 8px 0 24px;
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 12px 18px;
+  transition: background-color 0.15s ease, transform 0.05s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background-color: var(--navy);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background-color: var(--navy-hover);
+}
+
+.btn-secondary {
+  background-color: #E9ECEF;
+  color: var(--text);
+}
+
+.btn-secondary:hover {
+  background-color: #DCE1E7;
+}
+
+/* 할 일 영역 */
+.todo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.todo-header h2 {
+  font-size: 1.05rem;
+  color: var(--navy);
+}
+
+.todo-count {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.todo-input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.todo-input-row input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.todo-input-row input:focus {
+  border-color: var(--navy);
+}
+
+.todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background-color: #FAFAFB;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  gap: 10px;
+}
+
+.todo-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  word-break: break-word;
+}
+
+.todo-left input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--navy);
+  cursor: pointer;
+}
+
+.todo-text.done {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.btn-delete {
+  background: transparent;
+  color: var(--muted);
+  padding: 4px 8px;
+  font-size: 0.85rem;
+}
+
+.btn-delete:hover {
+  color: var(--danger);
+}
+
+.empty-msg {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 18px 0;
+}
